@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 700">
+  <defs>
+    <linearGradient id="pineA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A6B3C"/>
+      <stop offset="55%" stop-color="#0E4A28"/>
+      <stop offset="100%" stop-color="#08321C"/>
+    </linearGradient>
+    <linearGradient id="pineB" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22804A"/>
+      <stop offset="100%" stop-color="#0C3D24"/>
+    </linearGradient>
+    <radialGradient id="goldL" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFF4B0"/>
+      <stop offset="100%" stop-color="#D4A017"/>
+    </radialGradient>
+    <radialGradient id="redL" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FF6B73"/>
+      <stop offset="55%" stop-color="#C1121F"/>
+      <stop offset="100%" stop-color="#6B0C14"/>
+    </radialGradient>
+  </defs>
+  <rect x="192" y="605" width="34" height="88" rx="5" fill="#5A3318"/>
+  <path d="M210 18 C198 18 188 34 196 52 L210 78 L224 52 C232 34 222 18 210 18Z" fill="#F4C542"/>
+  <path d="M210 8 L216 28 L238 30 L220 44 L226 66 L210 54 L194 66 L200 44 L182 30 L204 28 Z" fill="#FFE176" stroke="#C9A227" stroke-width="1.5"/>
+  <path d="M210 70 C130 70 95 150 70 210 C120 185 175 175 210 175 C245 175 300 185 350 210 C325 150 290 70 210 70Z" fill="url(#pineB)"/>
+  <path d="M210 155 C105 155 55 250 28 335 C95 300 160 285 210 285 C260 285 325 300 392 335 C365 250 315 155 210 155Z" fill="url(#pineA)"/>
+  <path d="M210 265 C88 265 30 375 8 480 C90 435 155 415 210 415 C265 415 330 435 412 480 C390 375 332 265 210 265Z" fill="url(#pineB)"/>
+  <path d="M210 395 C70 395 18 510 4 605 C95 555 160 535 210 535 C260 535 325 555 416 605 C402 510 350 395 210 395Z" fill="url(#pineA)"/>
+  <path d="M92 250 C155 228 265 230 328 262" stroke="#E8C547" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9"/>
+  <path d="M55 365 C150 330 275 338 365 385" stroke="#E8C547" stroke-width="6" fill="none" stroke-linecap="round" opacity=".85"/>
+  <path d="M32 500 C140 455 280 462 388 518" stroke="#C1121F" stroke-width="5" fill="none" stroke-linecap="round" opacity=".75"/>
+  <circle cx="148" cy="205" r="11" fill="url(#redL)" stroke="#F4C542" stroke-width="2.5"/>
+  <circle cx="268" cy="218" r="10" fill="url(#goldL)"/>
+  <circle cx="210" cy="318" r="13" fill="url(#redL)" stroke="#FFE176" stroke-width="2.5"/>
+  <circle cx="108" cy="340" r="10" fill="url(#goldL)"/>
+  <circle cx="312" cy="352" r="11" fill="url(#redL)"/>
+  <circle cx="72" cy="468" r="12" fill="url(#goldL)" stroke="#FFF3B0" stroke-width="2"/>
+  <circle cx="210" cy="478" r="13" fill="url(#redL)" stroke="#F4C542" stroke-width="2.5"/>
+  <circle cx="338" cy="490" r="11" fill="url(#goldL)"/>
+  <circle cx="132" cy="548" r="10" fill="url(#redL)"/>
+  <circle cx="278" cy="542" r="10" fill="url(#goldL)"/>
+  <circle cx="168" cy="188" r="4.5" fill="#FFF6C2"/>
+  <circle cx="250" cy="268" r="4.5" fill="#FFF6C2"/>
+  <circle cx="140" cy="410" r="5" fill="#FFF6C2"/>
+  <circle cx="270" cy="428" r="5" fill="#FFF6C2"/>
+  <circle cx="188" cy="520" r="4.5" fill="#FFF6C2"/>
+  <circle cx="98" cy="530" r="4" fill="#FFF6C2"/>
+</svg>

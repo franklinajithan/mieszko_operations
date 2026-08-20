@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: mieszko-postgres
+    environment:
+      POSTGRES_USER: mieszko
+      POSTGRES_PASSWORD: mieszko
+      POSTGRES_DB: mieszko
+    ports:
+      - "5433:5432"
+    volumes:
+      - mieszko_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mieszko -d mieszko"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  mieszko_pg:

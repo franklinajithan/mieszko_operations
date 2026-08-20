@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+data/payment-book-cache.json
+data/payment-book-sync-log.json
+data/invoice-reconciliation.json
+*service-account*.json
+*gserviceaccount*.json
+**/credentials*.json
+*-23f313087590.json
